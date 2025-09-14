@@ -19,8 +19,7 @@ Objectives:
 Objects designed in Blender
 
 
-<img width="2258" height="1365" alt="t1_both" src="https://github.com/user-attachments/assets/8953644c-f45d-47ea-9f7e-6ca10b0c3d16" />
-Setup
+
 
 <img width="1014" height="626" alt="Task1-RRT (1)" src="https://github.com/user-attachments/assets/aa0c4971-7d61-46e2-844a-d705207836cb" />
 Run in Task 1
