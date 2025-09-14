@@ -16,6 +16,7 @@ Objectives:
 
 <img width="726" height="621" alt="Screenshot 2025-08-31 235959" src="https://github.com/user-attachments/assets/f03a429e-7054-4abe-b629-d9707a5f6795" />
 <img width="685" height="625" alt="Screenshot 2025-08-31 235944" src="https://github.com/user-attachments/assets/f1922f24-cf3a-4e58-8138-d0ba6a27d9d0" />
+
 Objects designed in Blender
 
 
